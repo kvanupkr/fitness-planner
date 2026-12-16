@@ -162,3 +162,9 @@ fitness-planner/
 
 - Calorie and macro numbers are model estimates, not clinical calculations.
 - The app does not store any user data; inputs are sent to the OpenAI API only to generate plans.
+
+
+## Deployed URL on Streamlit Community Cloud to check out real working of app
+
+https://fitness-planner-5etyprbpltc9ru8hixip4k.streamlit.app/
+
