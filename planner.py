@@ -159,8 +159,8 @@ def friendly_error(exc: Exception) -> str:
         return "The API key was rejected. Check OPENAI_API_KEY in your .env file or Streamlit secrets."
     if isinstance(exc, RateLimitError):
         return (
-            "Rate limit or quota reached. Make sure your OpenAI account has prepaid credits "
-            "and try again in a minute."
+            "Rate limit or quota reached. Free Daily Token Limit has reached its maximum. Please wait"
+            "and try again after 24 hours."
         )
     if isinstance(exc, APIConnectionError):
         return "Could not reach the OpenAI API. Check your internet connection and try again."
